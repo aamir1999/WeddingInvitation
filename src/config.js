@@ -1,0 +1,1 @@
+export default {groom:'Test',bride:'Test',groomParents:'Test',brideParents:'Test',date:'',venue:'',walimaDate:'',walimaVenue:'',whatsapp:'',dress:'',transport:'',accommodation:'',photos:[],music:'./media/reference-audio.m4a',theme:'rose'};
