@@ -1,21 +1,18 @@
-# Royal Nikah — recording edition
+# Royal Flora — Muslim wedding invitation
 
-Original React 18 / Vite recreation based on the supplied screen recording. Blush rose is default; emerald is selectable in the footer. No source code from the referenced website is included.
+React 18 + Vite. Run `npm install` and `npm run dev`. For deployment, `npm run build` and publish `dist/` (Vercel/Netlify: Vite preset, build `npm run build`, output `dist`).
 
-## Start
+Original layered botanical artwork, ivory doors, 4.05-second opening, animated petals, arched hero, repeating side florals, English/Urdu/Arabic, scratch date, countdown, calendar, timeline, RSVP, and editable demo details. The WebP images are generated from the editable SVG artwork in `public/media`. CSS embeds optimized artwork to allow offline preview. `src/App.jsx` holds components and translations; `src/config.js` holds sample names, primary dates, location, music, photo URLs and WhatsApp number. The two pre-wedding events and arrival are in the timeline JSX. Names remain Test & Test from the earlier request. No real event or accommodation booking is implied.
 
-```sh
-npm install
-npm run dev
-```
+## Reference demo schedule (London, GMT)
+- Monday, February 28, 2028, 8:30 PM: Mehendi, bride's house.
+- Tuesday, February 29, 2028, 10:00 AM: guest arrival; 10:30 AM: Nikah (reference: wedding ceremony); 8:00 PM: Haldi, groom's house.
+- Thursday, March 2, 2028, 7:30 PM: Walima (reference: reception).
+- Reference venue: Grand Palace Hall, city centre, London. Transportation pickup Central Station 3:30 PM; reference accommodation code WEDDING2028. Verify actual venue and arrangements before publication.
 
-Build using `npm run build`; deploy `dist/` to a static web host. The supplied standalone HTML preview uses a locally available older React runtime and is intended for browser preview only. It was tested in mobile-sized Chromium for opening, replay, date reveal, language switching, edit and countdown. Vite production build and Safari were not tested.
+The preview audio is extracted from the supplied screen recording, not a licensed master track. Replace it with music you have rights to publish. For example, set `music: './media/your-track.mp3'` in config. Gallery contains original decorative placeholders, not the reference photos. RSVP only sends through WhatsApp after you configure an international phone number without +. Map uses a location search, not verified coordinates. Date settings use GMT (appropriate for the demo's February/March dates); if using dates during daylight-saving months, update timezone handling. Changes in the edit form are saved in the current browser only; update config for shared deployments.
 
-## Customize
+The standalone preview is packaged separately using the locally available React 16 runtime, and tested in mobile-sized Chromium. React 18 Vite production build and physical iPhone Safari were not tested. The direct static HTML is a no-JS alternative, with no audio/animation/RSVP. The design is an original approximation of the reference, not a pixel-identical clone or original cinematic video.
 
-Edit `src/config.js` before building. Specify local date/time (for example `2027-06-30T10:00`), actual venue, parental names, WhatsApp number (country code plus digits without +), dress, transport and accommodation. Photos are optional: add your own images to `public/media` and set `photos: ['./media/photo1.jpg', './media/photo2.jpg']`. Until then the gallery shows decorative placeholders. Edit details in the browser saves locally to that browser only, not to other guests' devices. Pre-wedding events are currently unconfigured. The reference's sample dates and names were not copied.
-
-`public/media/reference-audio.m4a` is the audio track extracted from the user-provided screen recording, not the original isolated master soundtrack. It may contain recording artifacts. For public distribution, replace it with a track you own or have permission to use (or set `music: ''` and remove the file). Audio begins on user interaction. Fonts load from Google Fonts when available; local fallback fonts are used otherwise. The original entrance and dusk garden video assets were not provided separately; the animation and SVG garden are original approximations. The RSVP opens WhatsApp for the guest to send manually; there is no server or database. Calendar links and venue map require real details and internet connectivity. The page must be hosted for public sharing.
-
-## Entrance v3
-Rose entrance uses original embossed botanical artwork, a dimensional flap, metallic wax seal and decorative filigree, embedded in src/style.css. Existing React controls and invitation sections are retained. No screenshot is used as a clickable image. The reference audio is retained from the prior project; obtain permission before publishing.
+## Scratch-only update
+The heart has no reveal button. Drag a finger or mouse across the coating; once 55% of the actual heart area has been erased, the remaining coating clears. The countdown remains live and targets 29 February 2028, 10:30 AM London/GMT by default. The no-JavaScript fallback cannot support scratching or a live countdown.
